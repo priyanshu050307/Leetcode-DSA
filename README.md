@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1202-smallest-string-with-swaps](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/1202-smallest-string-with-swaps) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/3090-maximum-length-substring-with-two-occurrences) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sliding Window
@@ -211,6 +212,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/0020-valid-parentheses) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -262,4 +264,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Simulation
+|  |
+| ------- |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/3561-resulting-string-after-adjacent-removals) |
 <!---LeetCode Topics End-->
