@@ -288,4 +288,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/2097-valid-arrangement-of-pairs) |
+## Database
+|  |
+| ------- |
+| [0175-combine-two-tables](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/0175-combine-two-tables) |
 <!---LeetCode Topics End-->
