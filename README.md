@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/0001-two-sum) |
+| [0040-combination-sum-ii](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/0040-combination-sum-ii) |
 | [0053-maximum-subarray](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/0053-maximum-subarray) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -293,4 +294,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0175-combine-two-tables](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/0175-combine-two-tables) |
+## Backtracking
+|  |
+| ------- |
+| [0040-combination-sum-ii](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/0040-combination-sum-ii) |
 <!---LeetCode Topics End-->
