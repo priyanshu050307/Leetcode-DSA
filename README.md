@@ -98,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0189-rotate-array](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/0189-rotate-array) |
+| [0319-bulb-switcher](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/0319-bulb-switcher) |
 | [1201-ugly-number-iii](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/1201-ugly-number-iii) |
 | [2029-stone-game-ix](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/2029-stone-game-ix) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
@@ -332,4 +333,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0040-combination-sum-ii](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/0040-combination-sum-ii) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
