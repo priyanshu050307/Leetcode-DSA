@@ -94,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0389-find-the-difference](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/0389-find-the-difference) |
+| [0672-bulb-switcher-ii](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/0672-bulb-switcher-ii) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
 ## Math
@@ -101,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0189-rotate-array](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/0189-rotate-array) |
 | [0319-bulb-switcher](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/0319-bulb-switcher) |
+| [0672-bulb-switcher-ii](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/0672-bulb-switcher-ii) |
 | [1201-ugly-number-iii](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/1201-ugly-number-iii) |
 | [2029-stone-game-ix](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/2029-stone-game-ix) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
@@ -155,6 +157,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0112-path-sum](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/0112-path-sum) |
 | [0144-binary-tree-preorder-traversal](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/0145-binary-tree-postorder-traversal) |
+| [0672-bulb-switcher-ii](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2097-valid-arrangement-of-pairs](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/2097-valid-arrangement-of-pairs) |
@@ -166,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0102-binary-tree-level-order-traversal](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/0102-binary-tree-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/0112-path-sum) |
+| [0672-bulb-switcher-ii](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 ## Binary Tree
