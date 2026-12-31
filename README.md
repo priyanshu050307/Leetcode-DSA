@@ -110,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/0189-rotate-array) |
 | [0319-bulb-switcher](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/0319-bulb-switcher) |
 | [0672-bulb-switcher-ii](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/0672-bulb-switcher-ii) |
+| [1025-divisor-game](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/1025-divisor-game) |
 | [1030-matrix-cells-in-distance-order](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/1030-matrix-cells-in-distance-order) |
 | [1037-valid-boomerang](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/1037-valid-boomerang) |
 | [1201-ugly-number-iii](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/1201-ugly-number-iii) |
@@ -137,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Game Theory
 |  |
 | ------- |
+| [1025-divisor-game](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/1025-divisor-game) |
 | [2029-stone-game-ix](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/2029-stone-game-ix) |
 ## Nim Game
 |  |
@@ -209,6 +211,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/0053-maximum-subarray) |
 | [0115-distinct-subsequences](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/0115-distinct-subsequences) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [1025-divisor-game](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/1025-divisor-game) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2262-total-appeal-of-a-string](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/2262-total-appeal-of-a-string) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
@@ -378,6 +381,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/0319-bulb-switcher) |
+| [1025-divisor-game](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/1025-divisor-game) |
 ## Geometry
 |  |
 | ------- |
@@ -387,4 +391,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1030-matrix-cells-in-distance-order](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/1030-matrix-cells-in-distance-order) |
+## Impartial Game
+|  |
+| ------- |
+| [1025-divisor-game](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/1025-divisor-game) |
 <!---LeetCode Topics End-->
