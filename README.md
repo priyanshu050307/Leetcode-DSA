@@ -82,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0643-maximum-average-subarray-i](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/0643-maximum-average-subarray-i) |
 | [0875-koko-eating-bananas](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/0875-koko-eating-bananas) |
 | [1004-max-consecutive-ones-iii](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/1004-max-consecutive-ones-iii) |
+| [1037-valid-boomerang](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/1037-valid-boomerang) |
 | [1046-last-stone-weight](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/1046-last-stone-weight) |
 | [1202-smallest-string-with-swaps](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/1202-smallest-string-with-swaps) |
 | [2029-stone-game-ix](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/2029-stone-game-ix) |
@@ -108,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/0189-rotate-array) |
 | [0319-bulb-switcher](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/0319-bulb-switcher) |
 | [0672-bulb-switcher-ii](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/0672-bulb-switcher-ii) |
+| [1037-valid-boomerang](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/1037-valid-boomerang) |
 | [1201-ugly-number-iii](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/1201-ugly-number-iii) |
 | [2029-stone-game-ix](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/2029-stone-game-ix) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
@@ -373,4 +375,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/0319-bulb-switcher) |
+## Geometry
+|  |
+| ------- |
+| [1037-valid-boomerang](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/1037-valid-boomerang) |
 <!---LeetCode Topics End-->
