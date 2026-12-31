@@ -82,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0643-maximum-average-subarray-i](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/0643-maximum-average-subarray-i) |
 | [0875-koko-eating-bananas](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/0875-koko-eating-bananas) |
 | [1004-max-consecutive-ones-iii](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/1004-max-consecutive-ones-iii) |
+| [1030-matrix-cells-in-distance-order](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/1030-matrix-cells-in-distance-order) |
 | [1037-valid-boomerang](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/1037-valid-boomerang) |
 | [1046-last-stone-weight](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/1046-last-stone-weight) |
 | [1202-smallest-string-with-swaps](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/1202-smallest-string-with-swaps) |
@@ -109,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/0189-rotate-array) |
 | [0319-bulb-switcher](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/0319-bulb-switcher) |
 | [0672-bulb-switcher-ii](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/0672-bulb-switcher-ii) |
+| [1030-matrix-cells-in-distance-order](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/1030-matrix-cells-in-distance-order) |
 | [1037-valid-boomerang](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/1037-valid-boomerang) |
 | [1201-ugly-number-iii](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/1201-ugly-number-iii) |
 | [2029-stone-game-ix](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/2029-stone-game-ix) |
@@ -231,6 +233,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/0217-contains-duplicate) |
 | [0347-top-k-frequent-elements](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/0347-top-k-frequent-elements) |
 | [0389-find-the-difference](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/0389-find-the-difference) |
+| [1030-matrix-cells-in-distance-order](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/1030-matrix-cells-in-distance-order) |
 | [1202-smallest-string-with-swaps](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/1202-smallest-string-with-swaps) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -378,5 +381,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Geometry
 |  |
 | ------- |
+| [1030-matrix-cells-in-distance-order](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/1030-matrix-cells-in-distance-order) |
 | [1037-valid-boomerang](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/1037-valid-boomerang) |
+## Matrix
+|  |
+| ------- |
+| [1030-matrix-cells-in-distance-order](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/1030-matrix-cells-in-distance-order) |
 <!---LeetCode Topics End-->
