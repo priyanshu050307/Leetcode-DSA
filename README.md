@@ -102,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0389-find-the-difference](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/0389-find-the-difference) |
+| [0401-binary-watch](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/0401-binary-watch) |
 | [0672-bulb-switcher-ii](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/0672-bulb-switcher-ii) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
@@ -392,6 +393,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0040-combination-sum-ii](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/0040-combination-sum-ii) |
+| [0401-binary-watch](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/0401-binary-watch) |
 ## Brainteaser
 |  |
 | ------- |
