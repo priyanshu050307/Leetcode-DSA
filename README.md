@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0205-isomorphic-strings](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/0205-isomorphic-strings) |
 | [0217-contains-duplicate](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/0217-contains-duplicate) |
 | [0347-top-k-frequent-elements](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/0347-top-k-frequent-elements) |
+| [0383-ransom-note](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/0383-ransom-note) |
 | [0389-find-the-difference](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/0389-find-the-difference) |
 | [0424-longest-repeating-character-replacement](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/0424-longest-repeating-character-replacement) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/0438-find-all-anagrams-in-a-string) |
@@ -34,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0165-compare-version-numbers](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/0165-compare-version-numbers) |
 | [0205-isomorphic-strings](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/0205-isomorphic-strings) |
 | [0344-reverse-string](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/0344-reverse-string) |
+| [0383-ransom-note](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/0383-ransom-note) |
 | [0389-find-the-difference](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/0389-find-the-difference) |
 | [0424-longest-repeating-character-replacement](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/0424-longest-repeating-character-replacement) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/0438-find-all-anagrams-in-a-string) |
@@ -135,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0169-majority-element](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/0169-majority-element) |
 | [0347-top-k-frequent-elements](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/0347-top-k-frequent-elements) |
+| [0383-ransom-note](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/0383-ransom-note) |
 | [2029-stone-game-ix](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/2029-stone-game-ix) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/priyanshu050307/Leetcode-DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Game Theory
